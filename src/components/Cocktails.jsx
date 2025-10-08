@@ -58,7 +58,7 @@ const Cocktails = () => {
         </div>
 
         <div className="loved">
-          <h2>{t("cocktails.mocktails")}</h2>
+          <h2>{t("cocktails.mocktails_heading")}</h2>
 
           <ul>
             {mockTailLists.map(({ name, country, detail, price }) => (

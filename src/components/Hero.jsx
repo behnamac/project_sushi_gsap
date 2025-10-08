@@ -66,9 +66,11 @@ const Hero = () => {
     });
 
     videoRef.current.onloadedmetadata = () => {
-      tl.to(videoRef.current, {
-        currentTime: videoRef.current.duration,
-      });
+      if (videoRef.current && videoRef.current.duration) {
+        tl.to(videoRef.current, {
+          currentTime: videoRef.current.duration,
+        });
+      }
     };
   }, []);
 

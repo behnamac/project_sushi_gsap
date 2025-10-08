@@ -48,7 +48,7 @@
   },
   "cocktails": {
     "popular": "Beliebteste Cocktails:",
-    "mocktails": "Beliebteste Mocktails:",
+    "mocktails_heading": "Beliebteste Mocktails:",
     "items": {
       "chapel_hill": {
         "name": "Chapel Hill Shiraz",
