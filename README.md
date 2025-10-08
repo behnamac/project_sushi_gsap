@@ -1,6 +1,6 @@
 <div align="center">
   <br />
-  <h1>🍸 Cocktail Bar</h1>
+  <h1>🍣 Sushi Restaurant</h1>
   <br />
 
    <div>
@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   </div>
 
-  <h3 align="center">Stunning GSAP Cocktail Website</h3>
+  <h3 align="center">Stunning GSAP Sushi Restaurant Website</h3>
 </div>
 
 ## 📋 <a name="table">Table of Contents</a>
@@ -23,7 +23,7 @@
 
 ## <a name="introduction">🤖 Introduction</a>
 
-Build and deploy a stunning GSAP-powered cocktail website using React and Tailwind CSS—a modern, scroll-driven experience packed with advanced animations. Bring your design to life with dynamic SplitText reveals, smooth parallax scrolling, and scroll-triggered effects using GSAP’s ScrollTrigger. Lock sections in place with pinned animations, sync video playback to scroll position for cinematic storytelling, and enhance visual impact with scroll-based image masking. Create a custom animated carousel, craft seamless timeline animations across sections, and ensure a fully responsive UI that adapts beautifully across all screen sizes.
+Build and deploy a stunning GSAP-powered sushi restaurant website using React and Tailwind CSS—a modern, scroll-driven experience packed with advanced animations. Bring your design to life with dynamic SplitText reveals, smooth parallax scrolling, and scroll-triggered effects using GSAP's ScrollTrigger. Lock sections in place with pinned animations, sync video playback to scroll position for cinematic storytelling, and enhance visual impact with scroll-based image masking. Create a custom animated carousel, craft seamless timeline animations across sections, and ensure a fully responsive UI that adapts beautifully across all screen sizes. Features internationalization (i18n) with English and German language support for a complete restaurant experience.
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
 
@@ -37,9 +37,9 @@ Build and deploy a stunning GSAP-powered cocktail website using React and Tailwi
 
 ## <a name="features">🔋 Features</a>
 
-👉 **SplitText Animations**: Create impactful text reveals using GSAP’s SplitText for dynamic intros and section highlights.
+👉 **SplitText Animations**: Create impactful text reveals using GSAP's SplitText for dynamic intros and section highlights.
 
-👉 **ScrollTrigger Effects**: Power scroll-based animations and timeline control with GSAP’s ScrollTrigger.
+👉 **ScrollTrigger Effects**: Power scroll-based animations and timeline control with GSAP's ScrollTrigger.
 
 👉 **Parallax Scrolling**: Add immersive depth with smooth parallax effects that respond to user scroll.
 
@@ -54,6 +54,10 @@ Build and deploy a stunning GSAP-powered cocktail website using React and Tailwi
 👉 **Seamless Timeline Animations**: Craft smooth animation timelines that span across multiple sections.
 
 👉 **Responsive Design**: Ensure fluid UI and adaptive GSAP animations across all screen sizes.
+
+👉 **Internationalization (i18n)**: Full English and German language support with dynamic content switching.
+
+👉 **Restaurant Features**: Interactive menu navigation, customer testimonials, and contact information.
 
 And many more, including enhanced security and optimized video performance!
 
@@ -98,4 +102,4 @@ Assets and snippets used in the project are included in the public directory.
 
 ## <a name="more">🚀 More</a>
 
-This project demonstrates modern web development techniques using React, GSAP animations, and Tailwind CSS. Feel free to customize and extend the functionality to suit your needs.
+This project demonstrates modern web development techniques using React, GSAP animations, and Tailwind CSS for a complete sushi restaurant experience. Features include internationalization, responsive design, and advanced animations. Feel free to customize and extend the functionality to suit your needs.
