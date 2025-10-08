@@ -1,40 +1,52 @@
 .language-switcher {
   display: flex;
-  gap: 8px;
   align-items: center;
 }
 
-.lang-btn {
-  background: transparent;
+.language-select {
+  background: rgba(0, 0, 0, 0.3);
   border: 1px solid rgba(255, 255, 255, 0.3);
-  color: rgba(255, 255, 255, 0.7);
-  padding: 4px 12px;
+  color: #fff;
+  padding: 6px 12px;
   border-radius: 4px;
   cursor: pointer;
   transition: all 0.3s ease;
   font-size: 14px;
   font-weight: 500;
+  min-width: 120px;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 16px;
+  padding-right: 32px;
 }
 
-.lang-btn:hover {
+.language-select:hover {
   border-color: rgba(255, 255, 255, 0.6);
-  color: rgba(255, 255, 255, 0.9);
+  background-color: rgba(0, 0, 0, 0.5);
 }
 
-.lang-btn.active {
-  background: rgba(255, 255, 255, 0.1);
+.language-select:focus {
+  outline: none;
   border-color: rgba(255, 255, 255, 0.8);
-  color: white;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.language-select option {
+  background-color: #000;
+  color: #fff;
+  padding: 8px;
 }
 
 /* Responsive adjustments */
 @media (max-width: 768px) {
-  .language-switcher {
-    gap: 4px;
-  }
-
-  .lang-btn {
-    padding: 3px 8px;
+  .language-select {
+    padding: 4px 8px;
     font-size: 12px;
+    min-width: 100px;
+    padding-right: 28px;
+    background-size: 14px;
+    background-position: right 6px center;
   }
 }
