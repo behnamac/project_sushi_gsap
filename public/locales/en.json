@@ -1,114 +1,114 @@
 {
   "navigation": {
-    "cocktails": "Cocktails",
+    "cocktails": "Menu",
     "about": "About Us",
     "art": "The Art",
     "contact": "Contact"
   },
   "hero": {
-    "title": "MOJITO",
-    "tagline": "Cool. Crisp. Classic.",
-    "subtitle": "Sip the Spirit of Summer",
-    "description": "Every cocktail on our menu is a blend of premium ingredients, creative flair, and timeless recipes — designed to delight your senses.",
-    "cta": "View cocktails"
+    "title": "SUSHI",
+    "tagline": "Fresh. Pure. Authentic.",
+    "subtitle": "Taste the Art of Japan",
+    "description": "Every dish on our menu is a blend of premium ingredients, creative flair, and timeless recipes — designed to delight your senses.",
+    "cta": "View menu"
   },
   "about": {
-    "badge": "Best Cocktails",
+    "badge": "Best Restaurant",
     "title": "Where every detail matters",
-    "subtitle": "from muddle to garnish",
-    "description": "Every cocktail we serve is a reflection of our obsession with detail — from the first muddle to the final garnish. That care is what turns a simple drink into something truly memorable.",
+    "subtitle": "from knife to plate",
+    "description": "Every dish we serve is a reflection of our obsession with detail — from the first cut to the final presentation. That care is what turns a simple meal into something truly memorable.",
     "rating": "4.5/5",
     "customers": "More than +12000 customers"
   },
   "menu": {
-    "title": "Cocktail Menu",
-    "specialty": "Recipe for:",
+    "title": "Restaurant Menu",
+    "specialty": "Specialty:",
     "cocktails": {
       "classic_mojito": {
-        "name": "Classic Mojito",
-        "title": "Simple Ingredients, Bold Flavor",
-        "description": "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights."
+        "name": "Salmon Nigiri",
+        "title": "Fresh Ocean Flavor",
+        "description": "Premium salmon nigiri crafted with the finest cuts, served over perfectly seasoned sushi rice. Each piece is a testament to traditional Japanese techniques and fresh ingredients."
       },
       "raspberry_mojito": {
-        "name": "Raspberry Mojito",
-        "title": "A Zesty Classic That Never Fails",
-        "description": "The Margarita is a classic that balances tangy lime, smooth tequila, and a touch of sweetness. Shaken, frozen, or on the rocks—it's always crisp & refreshing."
+        "name": "Tuna Sashimi",
+        "title": "Premium Grade Excellence",
+        "description": "Sliced to perfection, our tuna sashimi showcases the natural beauty and flavor of the ocean. Served with wasabi and pickled ginger for the complete experience."
       },
       "violet_breeze": {
-        "name": "Violet Breeze",
-        "title": "Simple Ingredients, Bold Flavor",
-        "description": "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights."
+        "name": "Dragon Roll",
+        "title": "Artistry in Every Bite",
+        "description": "A masterpiece roll featuring eel, cucumber, and avocado, topped with eel sauce and sesame seeds. Each roll is crafted with precision and artistic flair."
       },
       "curacao_mojito": {
-        "name": "Curacao Mojito",
-        "title": "Crafted With Care, Poured With Love",
-        "description": "Each cocktail is made with fresh ingredients and a passion for perfecting every pour, whether you're celebrating or simply relaxing."
+        "name": "California Roll",
+        "title": "Crafted With Care, Served With Love",
+        "description": "Each sushi roll is made with fresh ingredients and a passion for perfecting every piece, whether you're celebrating or simply enjoying a meal."
       }
     }
   },
   "cocktails": {
-    "popular": "Most popular cocktails:",
-    "mocktails_heading": "Most loved mocktails:",
+    "popular": "Most popular sushi:",
+    "mocktails_heading": "Most loved appetizers:",
     "items": {
       "chapel_hill": {
-        "name": "Chapel Hill Shiraz",
-        "country": "AU",
-        "detail": "Battle",
-        "price": "$10"
+        "name": "Salmon Nigiri",
+        "country": "JP",
+        "detail": "Fresh",
+        "price": "$8"
       },
       "caten_malbee": {
-        "name": "Caten Malbee",
-        "country": "AU",
-        "detail": "Battle",
-        "price": "$49"
+        "name": "Tuna Sashimi",
+        "country": "JP",
+        "detail": "Premium",
+        "price": "$15"
       },
       "rhino_pale": {
-        "name": "Rhino Pale Ale",
-        "country": "CA",
-        "detail": "750 ml",
-        "price": "$20"
+        "name": "California Roll",
+        "country": "US",
+        "detail": "8 pieces",
+        "price": "$12"
       },
       "irish_guinness": {
-        "name": "Irish Guinness",
-        "country": "IE",
-        "detail": "600 ml",
-        "price": "$29"
+        "name": "Dragon Roll",
+        "country": "JP",
+        "detail": "8 pieces",
+        "price": "$18"
       }
     },
     "mocktails": {
       "tropical_bloom": {
-        "name": "Tropical Bloom",
-        "country": "US",
-        "detail": "Battle",
-        "price": "$10"
+        "name": "Edamame",
+        "country": "JP",
+        "detail": "Steamed",
+        "price": "$6"
       },
       "passionfruit_mint": {
-        "name": "Passionfruit Mint",
-        "country": "US",
-        "detail": "Battle",
-        "price": "$49"
+        "name": "Miso Soup",
+        "country": "JP",
+        "detail": "Traditional",
+        "price": "$4"
       },
       "citrus_glow": {
-        "name": "Citrus Glow",
-        "country": "CA",
-        "detail": "750 ml",
-        "price": "$20"
+        "name": "Seaweed Salad",
+        "country": "JP",
+        "detail": "Fresh",
+        "price": "$7"
       },
       "lavender_fizz": {
-        "name": "Lavender Fizz",
-        "country": "IE",
-        "detail": "600 ml",
-        "price": "$29"
+        "name": "Tempura Vegetables",
+        "country": "JP",
+        "detail": "Crispy",
+        "price": "$9"
       }
     }
   },
   "contact": {
     "title": "Where to Find Us",
-    "visit": "Visit Our Bar",
+    "visit": "Visit Our Restaurant",
     "address": "456, Raq Blvd. #404, Los Angeles, CA 90210",
     "contact_us": "Contact Us",
     "phone": "(555) 987-6543",
-    "email": "hello@cocktailbar.com",
+    "email": "hello@sushirestaurant.com",
     "hours": "Open Every Day",
     "socials": "Socials",
     "opening_hours": {
@@ -116,28 +116,28 @@
       "fri": "Fri",
       "sat": "Sat",
       "sun": "Sun",
-      "mon_thu_time": "11:00am – 12am",
-      "fri_time": "11:00am – 2am",
-      "sat_time": "9:00am – 2am",
-      "sun_time": "9:00am – 1am"
+      "mon_thu_time": "11:00am – 10pm",
+      "fri_time": "11:00am – 11pm",
+      "sat_time": "12:00pm – 11pm",
+      "sun_time": "12:00pm – 9pm"
     }
   },
   "features": {
-    "balanced": "Perfectly balanced blends",
+    "balanced": "Perfectly balanced flavors",
     "garnished": "Garnished to perfection",
-    "ice_cold": "Ice-cold every time",
-    "expertly": "Expertly shaken & stirred"
+    "ice_cold": "Fresh every time",
+    "expertly": "Expertly crafted by master chefs"
   },
   "good_points": {
     "ingredients": "Handpicked ingredients",
     "techniques": "Signature techniques",
-    "artistry": "Bartending artistry in action",
-    "flavors": "Freshly muddled flavors"
+    "artistry": "Sushi artistry in action",
+    "flavors": "Freshly prepared flavors"
   },
   "art": {
     "title": "The ART",
-    "perfection": "Sip-Worthy Perfection",
-    "craft": "Made with Craft, Poured with Passion",
-    "description": "This isn't just a drink. It's a carefully crafted moment made just for you."
+    "perfection": "Dining-Worthy Perfection",
+    "craft": "Made with Craft, Served with Passion",
+    "description": "This isn't just a meal. It's a carefully crafted moment made just for you."
   }
 }

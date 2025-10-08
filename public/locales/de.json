@@ -1,114 +1,114 @@
 {
   "navigation": {
-    "cocktails": "Cocktails",
+    "cocktails": "Speisekarte",
     "about": "Über uns",
     "art": "Die Kunst",
     "contact": "Kontakt"
   },
   "hero": {
-    "title": "MOJITO",
-    "tagline": "Cool. Knackig. Klassisch.",
-    "subtitle": "Schlürfen Sie den Geist des Sommers",
-    "description": "Jeder Cocktail auf unserer Karte ist eine Mischung aus Premium-Zutaten, kreativem Flair und zeitlosen Rezepten — entwickelt, um Ihre Sinne zu erfreuen.",
-    "cta": "Cocktails ansehen"
+    "title": "SUSHI",
+    "tagline": "Frisch. Rein. Authentisch.",
+    "subtitle": "Schmecken Sie die Kunst Japans",
+    "description": "Jedes Gericht auf unserer Karte ist eine Mischung aus Premium-Zutaten, kreativem Flair und zeitlosen Rezepten — entwickelt, um Ihre Sinne zu erfreuen.",
+    "cta": "Speisekarte ansehen"
   },
   "about": {
-    "badge": "Beste Cocktails",
+    "badge": "Bestes Restaurant",
     "title": "Wo jedes Detail zählt",
-    "subtitle": "vom Muddling bis zur Garnierung",
-    "description": "Jeder Cocktail, den wir servieren, ist ein Spiegelbild unserer Besessenheit für Details — vom ersten Muddling bis zur finalen Garnierung. Diese Sorgfalt verwandelt ein einfaches Getränk in etwas wirklich Unvergessliches.",
+    "subtitle": "vom Messer bis zum Teller",
+    "description": "Jedes Gericht, das wir servieren, ist ein Spiegelbild unserer Besessenheit für Details — vom ersten Schnitt bis zur finalen Präsentation. Diese Sorgfalt verwandelt eine einfache Mahlzeit in etwas wirklich Unvergessliches.",
     "rating": "4.5/5",
     "customers": "Mehr als +12000 Kunden"
   },
   "menu": {
-    "title": "Cocktail-Karte",
-    "specialty": "Rezept für:",
+    "title": "Restaurant-Speisekarte",
+    "specialty": "Spezialität:",
     "cocktails": {
       "classic_mojito": {
-        "name": "Klassischer Mojito",
-        "title": "Einfache Zutaten, kühner Geschmack",
-        "description": "Hergestellt mit Tequila, Limettensaft und Orangenlikör ist der Margarita einfach zuzubereiten und voller Charakter. Fügen Sie einen gesalzenen Rand für das perfekte Getränk an Sommernächten hinzu."
+        "name": "Lachs Nigiri",
+        "title": "Frischer Ozeangeschmack",
+        "description": "Premium Lachs Nigiri, hergestellt mit den feinsten Schnitten, serviert über perfekt gewürztem Sushi-Reis. Jedes Stück ist ein Zeugnis traditioneller japanischer Techniken und frischer Zutaten."
       },
       "raspberry_mojito": {
-        "name": "Himbeer-Mojito",
-        "title": "Ein würziger Klassiker, der nie versagt",
-        "description": "Der Margarita ist ein Klassiker, der würzige Limette, sanften Tequila und eine Prise Süße ausbalanciert. Geschüttelt, gefroren oder on the rocks — er ist immer knackig und erfrischend."
+        "name": "Thunfisch Sashimi",
+        "title": "Premium-Grade Exzellenz",
+        "description": "Perfekt geschnitten, zeigt unser Thunfisch Sashimi die natürliche Schönheit und den Geschmack des Ozeans. Serviert mit Wasabi und eingelegtem Ingwer für das vollständige Erlebnis."
       },
       "violet_breeze": {
-        "name": "Violetter Hauch",
-        "title": "Einfache Zutaten, kühner Geschmack",
-        "description": "Hergestellt mit Tequila, Limettensaft und Orangenlikör ist der Margarita einfach zuzubereiten und voller Charakter. Fügen Sie einen gesalzenen Rand für das perfekte Getränk an Sommernächten hinzu."
+        "name": "Drachen-Rolle",
+        "title": "Kunstfertigkeit in jedem Bissen",
+        "description": "Ein Meisterwerk-Rolle mit Aal, Gurke und Avocado, belegt mit Aal-Sauce und Sesamsamen. Jede Rolle wird mit Präzision und künstlerischem Flair hergestellt."
       },
       "curacao_mojito": {
-        "name": "Curacao-Mojito",
-        "title": "Mit Sorgfalt hergestellt, mit Liebe eingeschenkt",
-        "description": "Jeder Cocktail wird mit frischen Zutaten und einer Leidenschaft für die Perfektionierung jedes Einschenkens hergestellt, ob Sie feiern oder einfach entspannen."
+        "name": "Kalifornien-Rolle",
+        "title": "Mit Sorgfalt hergestellt, mit Liebe serviert",
+        "description": "Jede Sushi-Rolle wird mit frischen Zutaten und einer Leidenschaft für die Perfektionierung jedes Stücks hergestellt, ob Sie feiern oder einfach eine Mahlzeit genießen."
       }
     }
   },
   "cocktails": {
-    "popular": "Beliebteste Cocktails:",
-    "mocktails_heading": "Beliebteste Mocktails:",
+    "popular": "Beliebteste Sushi:",
+    "mocktails_heading": "Beliebteste Vorspeisen:",
     "items": {
       "chapel_hill": {
-        "name": "Chapel Hill Shiraz",
-        "country": "AU",
-        "detail": "Flasche",
-        "price": "10€"
+        "name": "Lachs Nigiri",
+        "country": "JP",
+        "detail": "Frisch",
+        "price": "8€"
       },
       "caten_malbee": {
-        "name": "Caten Malbee",
-        "country": "AU",
-        "detail": "Flasche",
-        "price": "49€"
+        "name": "Thunfisch Sashimi",
+        "country": "JP",
+        "detail": "Premium",
+        "price": "15€"
       },
       "rhino_pale": {
-        "name": "Rhino Pale Ale",
-        "country": "CA",
-        "detail": "750 ml",
-        "price": "20€"
+        "name": "Kalifornien-Rolle",
+        "country": "US",
+        "detail": "8 Stück",
+        "price": "12€"
       },
       "irish_guinness": {
-        "name": "Irish Guinness",
-        "country": "IE",
-        "detail": "600 ml",
-        "price": "29€"
+        "name": "Drachen-Rolle",
+        "country": "JP",
+        "detail": "8 Stück",
+        "price": "18€"
       }
     },
     "mocktails": {
       "tropical_bloom": {
-        "name": "Tropische Blüte",
-        "country": "US",
-        "detail": "Flasche",
-        "price": "10€"
+        "name": "Edamame",
+        "country": "JP",
+        "detail": "Gedämpft",
+        "price": "6€"
       },
       "passionfruit_mint": {
-        "name": "Passionsfrucht-Minze",
-        "country": "US",
-        "detail": "Flasche",
-        "price": "49€"
+        "name": "Miso-Suppe",
+        "country": "JP",
+        "detail": "Traditionell",
+        "price": "4€"
       },
       "citrus_glow": {
-        "name": "Zitrus-Glanz",
-        "country": "CA",
-        "detail": "750 ml",
-        "price": "20€"
+        "name": "Seetang-Salat",
+        "country": "JP",
+        "detail": "Frisch",
+        "price": "7€"
       },
       "lavender_fizz": {
-        "name": "Lavendel-Fizz",
-        "country": "IE",
-        "detail": "600 ml",
-        "price": "29€"
+        "name": "Tempura-Gemüse",
+        "country": "JP",
+        "detail": "Knusprig",
+        "price": "9€"
       }
     }
   },
   "contact": {
     "title": "Wo Sie uns finden",
-    "visit": "Besuchen Sie unsere Bar",
+    "visit": "Besuchen Sie unser Restaurant",
     "address": "456, Raq Blvd. #404, Los Angeles, CA 90210",
     "contact_us": "Kontaktieren Sie uns",
     "phone": "(555) 987-6543",
-    "email": "hello@cocktailbar.com",
+    "email": "hello@sushirestaurant.com",
     "hours": "Täglich geöffnet",
     "socials": "Soziale Medien",
     "opening_hours": {
@@ -116,28 +116,28 @@
       "fri": "Fr",
       "sat": "Sa",
       "sun": "So",
-      "mon_thu_time": "11:00–24:00",
-      "fri_time": "11:00–02:00",
-      "sat_time": "09:00–02:00",
-      "sun_time": "09:00–01:00"
+      "mon_thu_time": "11:00–22:00",
+      "fri_time": "11:00–23:00",
+      "sat_time": "12:00–23:00",
+      "sun_time": "12:00–21:00"
     }
   },
   "features": {
-    "balanced": "Perfekt ausbalancierte Mischungen",
+    "balanced": "Perfekt ausbalancierte Aromen",
     "garnished": "Perfekt garniert",
-    "ice_cold": "Immer eiskalt",
-    "expertly": "Expertenhaft geschüttelt & gerührt"
+    "ice_cold": "Immer frisch",
+    "expertly": "Expertenhaft von Meisterköchen zubereitet"
   },
   "good_points": {
     "ingredients": "Handverlesene Zutaten",
     "techniques": "Signature-Techniken",
-    "artistry": "Barkunst in Aktion",
-    "flavors": "Frisch gemixte Aromen"
+    "artistry": "Sushi-Kunst in Aktion",
+    "flavors": "Frisch zubereitete Aromen"
   },
   "art": {
     "title": "Die KUNST",
-    "perfection": "Trinkwürdige Perfektion",
-    "craft": "Mit Handwerk gemacht, mit Leidenschaft eingeschenkt",
-    "description": "Das ist nicht nur ein Getränk. Es ist ein sorgfältig gestalteter Moment, der nur für Sie gemacht wurde."
+    "perfection": "Essenswürdige Perfektion",
+    "craft": "Mit Handwerk gemacht, mit Leidenschaft serviert",
+    "description": "Das ist nicht nur eine Mahlzeit. Es ist ein sorgfältig gestalteter Moment, der nur für Sie gemacht wurde."
   }
 }
