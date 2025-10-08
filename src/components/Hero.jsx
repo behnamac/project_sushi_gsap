@@ -3,9 +3,11 @@ import gsap from "gsap";
 import { SplitText } from "gsap/all";
 import { useRef } from "react";
 import { useMediaQuery } from "react-responsive";
+import { useLanguage } from "../contexts/LanguageContext.jsx";
 
 const Hero = () => {
   const videoRef = useRef();
+  const { t } = useLanguage();
 
   const isMobile = useMediaQuery({ maxWidth: 767 });
 
@@ -73,7 +75,7 @@ const Hero = () => {
   return (
     <>
       <section id="hero" className="noisy">
-        <h1 className="title">MOJITO</h1>
+        <h1 className="title">{t("hero.title")}</h1>
 
         <img
           src="/images/hero-left-leaf.png"
@@ -91,19 +93,13 @@ const Hero = () => {
 
           <div className="content">
             <div className="space-y-5 hidden md:block">
-              <p>Cool. Crisp. Classic.</p>
-              <p className="subtitle">
-                Sip the Spirit <br /> of Summer
-              </p>
+              <p>{t("hero.tagline")}</p>
+              <p className="subtitle">{t("hero.subtitle")}</p>
             </div>
 
             <div className="view-cocktails">
-              <p className="subtitle">
-                Every cocktail on our menu is a blend of premium ingredients,
-                creative flair, and timeless recipes — designed to delight your
-                senses.
-              </p>
-              <a href="#cocktails">View cocktails</a>
+              <p className="subtitle">{t("hero.description")}</p>
+              <a href="#cocktails">{t("hero.cta")}</a>
             </div>
           </div>
         </div>

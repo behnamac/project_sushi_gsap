@@ -1,9 +1,18 @@
-import { openingHours, socials } from "../../constants/index.js";
 import { useGSAP } from "@gsap/react";
 import { SplitText } from "gsap/all";
 import gsap from "gsap";
+import { useLanguage } from "../contexts/LanguageContext.jsx";
+import {
+  getOpeningHours,
+  socials,
+  getStoreInfo,
+} from "../../constants/index.js";
 
 const Contact = () => {
+  const { t } = useLanguage();
+  const openingHours = getOpeningHours(t);
+  const storeInfo = getStoreInfo(t);
+
   useGSAP(() => {
     const titleSplit = SplitText.create("#contact h2", { type: "words" });
 
@@ -56,21 +65,21 @@ const Contact = () => {
       />
 
       <div className="content">
-        <h2>Where to Find Us</h2>
+        <h2>{t("contact.title")}</h2>
 
         <div>
-          <h3>Visit Our Bar</h3>
-          <p>456, Raq Blvd. #404, Los Angeles, CA 90210</p>
+          <h3>{t("contact.visit")}</h3>
+          <p>{t("contact.address")}</p>
         </div>
 
         <div>
-          <h3>Contact Us</h3>
-          <p>(555) 987-6543</p>
-          <p>hello@cocktailbar.com</p>
+          <h3>{t("contact.contact_us")}</h3>
+          <p>{t("contact.phone")}</p>
+          <p>{t("contact.email")}</p>
         </div>
 
         <div>
-          <h3>Open Every Day</h3>
+          <h3>{t("contact.hours")}</h3>
           {openingHours.map((time) => (
             <p key={time.day}>
               {time.day} : {time.time}
@@ -79,7 +88,7 @@ const Contact = () => {
         </div>
 
         <div>
-          <h3>Socials</h3>
+          <h3>{t("contact.socials")}</h3>
 
           <div className="flex-center gap-5">
             {socials.map((social) => (

@@ -1,73 +1,76 @@
-const navLinks = [
+// Navigation links - will be handled by i18n
+const getNavLinks = (t) => [
   {
     id: "cocktails",
-    title: "Cocktails",
+    title: t("navigation.cocktails"),
   },
   {
     id: "about",
-    title: "About Us",
+    title: t("navigation.about"),
   },
   {
     id: "work",
-    title: "The Art",
+    title: t("navigation.art"),
   },
   {
     id: "contact",
-    title: "Contact",
+    title: t("navigation.contact"),
   },
 ];
 
-const cocktailLists = [
+// Cocktail lists - will be handled by i18n
+const getCocktailLists = (t) => [
   {
-    name: "Chapel Hill Shiraz",
+    name: t("cocktails.items.chapel_hill.name"),
     country: "AU",
-    detail: "Battle",
-    price: "$10",
+    detail: t("cocktails.items.chapel_hill.detail"),
+    price: t("cocktails.items.chapel_hill.price"),
   },
   {
-    name: "Caten Malbee",
+    name: t("cocktails.items.caten_malbee.name"),
     country: "AU",
-    detail: "Battle",
-    price: "$49",
+    detail: t("cocktails.items.caten_malbee.detail"),
+    price: t("cocktails.items.caten_malbee.price"),
   },
   {
-    name: "Rhino Pale Ale",
+    name: t("cocktails.items.rhino_pale.name"),
     country: "CA",
-    detail: "750 ml",
-    price: "$20",
+    detail: t("cocktails.items.rhino_pale.detail"),
+    price: t("cocktails.items.rhino_pale.price"),
   },
   {
-    name: "Irish Guinness",
+    name: t("cocktails.items.irish_guinness.name"),
     country: "IE",
-    detail: "600 ml",
-    price: "$29",
+    detail: t("cocktails.items.irish_guinness.detail"),
+    price: t("cocktails.items.irish_guinness.price"),
   },
 ];
 
-const mockTailLists = [
+// Mocktail lists - will be handled by i18n
+const getMocktailLists = (t) => [
   {
-    name: "Tropical Bloom",
+    name: t("cocktails.mocktails.tropical_bloom.name"),
     country: "US",
-    detail: "Battle",
-    price: "$10",
+    detail: t("cocktails.mocktails.tropical_bloom.detail"),
+    price: t("cocktails.mocktails.tropical_bloom.price"),
   },
   {
-    name: "Passionfruit Mint",
+    name: t("cocktails.mocktails.passionfruit_mint.name"),
     country: "US",
-    detail: "Battle",
-    price: "$49",
+    detail: t("cocktails.mocktails.passionfruit_mint.detail"),
+    price: t("cocktails.mocktails.passionfruit_mint.price"),
   },
   {
-    name: "Citrus Glow",
+    name: t("cocktails.mocktails.citrus_glow.name"),
     country: "CA",
-    detail: "750 ml",
-    price: "$20",
+    detail: t("cocktails.mocktails.citrus_glow.detail"),
+    price: t("cocktails.mocktails.citrus_glow.price"),
   },
   {
-    name: "Lavender Fizz",
+    name: t("cocktails.mocktails.lavender_fizz.name"),
     country: "IE",
-    detail: "600 ml",
-    price: "$29",
+    detail: t("cocktails.mocktails.lavender_fizz.detail"),
+    price: t("cocktails.mocktails.lavender_fizz.price"),
   },
 ];
 
@@ -86,34 +89,48 @@ const profileLists = [
   },
 ];
 
-const featureLists = [
-  "Perfectly balanced blends",
-  "Garnished to perfection",
-  "Ice-cold every time",
-  "Expertly shaken & stirred",
+// Feature lists - will be handled by i18n
+const getFeatureLists = (t) => [
+  t("features.balanced"),
+  t("features.garnished"),
+  t("features.ice_cold"),
+  t("features.expertly"),
 ];
 
-const goodLists = [
-  "Handpicked ingredients",
-  "Signature techniques",
-  "Bartending artistry in action",
-  "Freshly muddled flavors",
+const getGoodLists = (t) => [
+  t("good_points.ingredients"),
+  t("good_points.techniques"),
+  t("good_points.artistry"),
+  t("good_points.flavors"),
 ];
 
-const storeInfo = {
-  heading: "Where to Find Us",
-  address: "456, Raq Blvd. #404, Los Angeles, CA 90210",
+// Store info - will be handled by i18n
+const getStoreInfo = (t) => ({
+  heading: t("contact.title"),
+  address: t("contact.address"),
   contact: {
-    phone: "(555) 987-6543",
-    email: "hello@cocktailbar.com",
+    phone: t("contact.phone"),
+    email: t("contact.email"),
   },
-};
+});
 
-const openingHours = [
-  { day: "Mon–Thu", time: "11:00am – 12am" },
-  { day: "Fri", time: "11:00am – 2am" },
-  { day: "Sat", time: "9:00am – 2am" },
-  { day: "Sun", time: "9:00am – 1am" },
+const getOpeningHours = (t) => [
+  {
+    day: t("contact.opening_hours.mon_thu"),
+    time: t("contact.opening_hours.mon_thu_time"),
+  },
+  {
+    day: t("contact.opening_hours.fri"),
+    time: t("contact.opening_hours.fri_time"),
+  },
+  {
+    day: t("contact.opening_hours.sat"),
+    time: t("contact.opening_hours.sat_time"),
+  },
+  {
+    day: t("contact.opening_hours.sun"),
+    time: t("contact.opening_hours.sun_time"),
+  },
 ];
 
 const socials = [
@@ -134,50 +151,47 @@ const socials = [
   },
 ];
 
-const allCocktails = [
+// All cocktails - will be handled by i18n
+const getAllCocktails = (t) => [
   {
     id: 1,
-    name: "Classic Mojito",
+    name: t("menu.cocktails.classic_mojito.name"),
     image: "/images/drink1.png",
-    title: "Simple Ingredients, Bold Flavor",
-    description:
-      "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights.",
+    title: t("menu.cocktails.classic_mojito.title"),
+    description: t("menu.cocktails.classic_mojito.description"),
   },
   {
     id: 2,
-    name: "Raspberry Mojito",
+    name: t("menu.cocktails.raspberry_mojito.name"),
     image: "/images/drink2.png",
-    title: "A Zesty Classic That Never Fails",
-    description:
-      "The Margarita is a classic that balances tangy lime, smooth tequila, and a touch of sweetness. Shaken, frozen, or on the rocks—it’s always crisp & refreshing.",
+    title: t("menu.cocktails.raspberry_mojito.title"),
+    description: t("menu.cocktails.raspberry_mojito.description"),
   },
   {
     id: 3,
-    name: "Violet Breeze",
+    name: t("menu.cocktails.violet_breeze.name"),
     image: "/images/drink3.png",
-    title: "Simple Ingredients, Bold Flavor",
-    description:
-      "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights.",
+    title: t("menu.cocktails.violet_breeze.title"),
+    description: t("menu.cocktails.violet_breeze.description"),
   },
   {
     id: 4,
-    name: "Curacao Mojito",
+    name: t("menu.cocktails.curacao_mojito.name"),
     image: "/images/drink4.png",
-    title: "Crafted With Care, Poured With Love",
-    description:
-      "Each cocktail is made with fresh ingredients and a passion for perfecting every pour, whether you're celebrating or simply relaxing.",
+    title: t("menu.cocktails.curacao_mojito.title"),
+    description: t("menu.cocktails.curacao_mojito.description"),
   },
 ];
 
 export {
-  navLinks,
-  cocktailLists,
-  mockTailLists,
+  getNavLinks,
+  getCocktailLists,
+  getMocktailLists,
   profileLists,
-  featureLists,
-  goodLists,
-  openingHours,
-  storeInfo,
+  getFeatureLists,
+  getGoodLists,
+  getOpeningHours,
+  getStoreInfo,
   socials,
-  allCocktails,
+  getAllCocktails,
 };

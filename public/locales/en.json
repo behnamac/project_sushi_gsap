@@ -1,0 +1,143 @@
+{
+  "navigation": {
+    "cocktails": "Cocktails",
+    "about": "About Us",
+    "art": "The Art",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "MOJITO",
+    "tagline": "Cool. Crisp. Classic.",
+    "subtitle": "Sip the Spirit of Summer",
+    "description": "Every cocktail on our menu is a blend of premium ingredients, creative flair, and timeless recipes — designed to delight your senses.",
+    "cta": "View cocktails"
+  },
+  "about": {
+    "badge": "Best Cocktails",
+    "title": "Where every detail matters",
+    "subtitle": "from muddle to garnish",
+    "description": "Every cocktail we serve is a reflection of our obsession with detail — from the first muddle to the final garnish. That care is what turns a simple drink into something truly memorable.",
+    "rating": "4.5/5",
+    "customers": "More than +12000 customers"
+  },
+  "menu": {
+    "title": "Cocktail Menu",
+    "specialty": "Recipe for:",
+    "cocktails": {
+      "classic_mojito": {
+        "name": "Classic Mojito",
+        "title": "Simple Ingredients, Bold Flavor",
+        "description": "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights."
+      },
+      "raspberry_mojito": {
+        "name": "Raspberry Mojito",
+        "title": "A Zesty Classic That Never Fails",
+        "description": "The Margarita is a classic that balances tangy lime, smooth tequila, and a touch of sweetness. Shaken, frozen, or on the rocks—it's always crisp & refreshing."
+      },
+      "violet_breeze": {
+        "name": "Violet Breeze",
+        "title": "Simple Ingredients, Bold Flavor",
+        "description": "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights."
+      },
+      "curacao_mojito": {
+        "name": "Curacao Mojito",
+        "title": "Crafted With Care, Poured With Love",
+        "description": "Each cocktail is made with fresh ingredients and a passion for perfecting every pour, whether you're celebrating or simply relaxing."
+      }
+    }
+  },
+  "cocktails": {
+    "popular": "Most popular cocktails:",
+    "mocktails": "Most loved mocktails:",
+    "items": {
+      "chapel_hill": {
+        "name": "Chapel Hill Shiraz",
+        "country": "AU",
+        "detail": "Battle",
+        "price": "$10"
+      },
+      "caten_malbee": {
+        "name": "Caten Malbee",
+        "country": "AU",
+        "detail": "Battle",
+        "price": "$49"
+      },
+      "rhino_pale": {
+        "name": "Rhino Pale Ale",
+        "country": "CA",
+        "detail": "750 ml",
+        "price": "$20"
+      },
+      "irish_guinness": {
+        "name": "Irish Guinness",
+        "country": "IE",
+        "detail": "600 ml",
+        "price": "$29"
+      }
+    },
+    "mocktails": {
+      "tropical_bloom": {
+        "name": "Tropical Bloom",
+        "country": "US",
+        "detail": "Battle",
+        "price": "$10"
+      },
+      "passionfruit_mint": {
+        "name": "Passionfruit Mint",
+        "country": "US",
+        "detail": "Battle",
+        "price": "$49"
+      },
+      "citrus_glow": {
+        "name": "Citrus Glow",
+        "country": "CA",
+        "detail": "750 ml",
+        "price": "$20"
+      },
+      "lavender_fizz": {
+        "name": "Lavender Fizz",
+        "country": "IE",
+        "detail": "600 ml",
+        "price": "$29"
+      }
+    }
+  },
+  "contact": {
+    "title": "Where to Find Us",
+    "visit": "Visit Our Bar",
+    "address": "456, Raq Blvd. #404, Los Angeles, CA 90210",
+    "contact_us": "Contact Us",
+    "phone": "(555) 987-6543",
+    "email": "hello@cocktailbar.com",
+    "hours": "Open Every Day",
+    "socials": "Socials",
+    "opening_hours": {
+      "mon_thu": "Mon–Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun",
+      "mon_thu_time": "11:00am – 12am",
+      "fri_time": "11:00am – 2am",
+      "sat_time": "9:00am – 2am",
+      "sun_time": "9:00am – 1am"
+    }
+  },
+  "features": {
+    "balanced": "Perfectly balanced blends",
+    "garnished": "Garnished to perfection",
+    "ice_cold": "Ice-cold every time",
+    "expertly": "Expertly shaken & stirred"
+  },
+  "good_points": {
+    "ingredients": "Handpicked ingredients",
+    "techniques": "Signature techniques",
+    "artistry": "Bartending artistry in action",
+    "flavors": "Freshly muddled flavors"
+  },
+  "art": {
+    "title": "The ART",
+    "perfection": "Sip-Worthy Perfection",
+    "craft": "Made with Craft, Poured with Passion",
+    "description": "This isn't just a drink. It's a carefully crafted moment made just for you."
+  }
+}

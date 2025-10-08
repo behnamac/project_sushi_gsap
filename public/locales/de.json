@@ -1,0 +1,143 @@
+{
+  "navigation": {
+    "cocktails": "Cocktails",
+    "about": "Über uns",
+    "art": "Die Kunst",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "MOJITO",
+    "tagline": "Cool. Knackig. Klassisch.",
+    "subtitle": "Schlürfen Sie den Geist des Sommers",
+    "description": "Jeder Cocktail auf unserer Karte ist eine Mischung aus Premium-Zutaten, kreativem Flair und zeitlosen Rezepten — entwickelt, um Ihre Sinne zu erfreuen.",
+    "cta": "Cocktails ansehen"
+  },
+  "about": {
+    "badge": "Beste Cocktails",
+    "title": "Wo jedes Detail zählt",
+    "subtitle": "vom Muddling bis zur Garnierung",
+    "description": "Jeder Cocktail, den wir servieren, ist ein Spiegelbild unserer Besessenheit für Details — vom ersten Muddling bis zur finalen Garnierung. Diese Sorgfalt verwandelt ein einfaches Getränk in etwas wirklich Unvergessliches.",
+    "rating": "4.5/5",
+    "customers": "Mehr als +12000 Kunden"
+  },
+  "menu": {
+    "title": "Cocktail-Karte",
+    "specialty": "Rezept für:",
+    "cocktails": {
+      "classic_mojito": {
+        "name": "Klassischer Mojito",
+        "title": "Einfache Zutaten, kühner Geschmack",
+        "description": "Hergestellt mit Tequila, Limettensaft und Orangenlikör ist der Margarita einfach zuzubereiten und voller Charakter. Fügen Sie einen gesalzenen Rand für das perfekte Getränk an Sommernächten hinzu."
+      },
+      "raspberry_mojito": {
+        "name": "Himbeer-Mojito",
+        "title": "Ein würziger Klassiker, der nie versagt",
+        "description": "Der Margarita ist ein Klassiker, der würzige Limette, sanften Tequila und eine Prise Süße ausbalanciert. Geschüttelt, gefroren oder on the rocks — er ist immer knackig und erfrischend."
+      },
+      "violet_breeze": {
+        "name": "Violetter Hauch",
+        "title": "Einfache Zutaten, kühner Geschmack",
+        "description": "Hergestellt mit Tequila, Limettensaft und Orangenlikör ist der Margarita einfach zuzubereiten und voller Charakter. Fügen Sie einen gesalzenen Rand für das perfekte Getränk an Sommernächten hinzu."
+      },
+      "curacao_mojito": {
+        "name": "Curacao-Mojito",
+        "title": "Mit Sorgfalt hergestellt, mit Liebe eingeschenkt",
+        "description": "Jeder Cocktail wird mit frischen Zutaten und einer Leidenschaft für die Perfektionierung jedes Einschenkens hergestellt, ob Sie feiern oder einfach entspannen."
+      }
+    }
+  },
+  "cocktails": {
+    "popular": "Beliebteste Cocktails:",
+    "mocktails": "Beliebteste Mocktails:",
+    "items": {
+      "chapel_hill": {
+        "name": "Chapel Hill Shiraz",
+        "country": "AU",
+        "detail": "Flasche",
+        "price": "10€"
+      },
+      "caten_malbee": {
+        "name": "Caten Malbee",
+        "country": "AU",
+        "detail": "Flasche",
+        "price": "49€"
+      },
+      "rhino_pale": {
+        "name": "Rhino Pale Ale",
+        "country": "CA",
+        "detail": "750 ml",
+        "price": "20€"
+      },
+      "irish_guinness": {
+        "name": "Irish Guinness",
+        "country": "IE",
+        "detail": "600 ml",
+        "price": "29€"
+      }
+    },
+    "mocktails": {
+      "tropical_bloom": {
+        "name": "Tropische Blüte",
+        "country": "US",
+        "detail": "Flasche",
+        "price": "10€"
+      },
+      "passionfruit_mint": {
+        "name": "Passionsfrucht-Minze",
+        "country": "US",
+        "detail": "Flasche",
+        "price": "49€"
+      },
+      "citrus_glow": {
+        "name": "Zitrus-Glanz",
+        "country": "CA",
+        "detail": "750 ml",
+        "price": "20€"
+      },
+      "lavender_fizz": {
+        "name": "Lavendel-Fizz",
+        "country": "IE",
+        "detail": "600 ml",
+        "price": "29€"
+      }
+    }
+  },
+  "contact": {
+    "title": "Wo Sie uns finden",
+    "visit": "Besuchen Sie unsere Bar",
+    "address": "456, Raq Blvd. #404, Los Angeles, CA 90210",
+    "contact_us": "Kontaktieren Sie uns",
+    "phone": "(555) 987-6543",
+    "email": "hello@cocktailbar.com",
+    "hours": "Täglich geöffnet",
+    "socials": "Soziale Medien",
+    "opening_hours": {
+      "mon_thu": "Mo–Do",
+      "fri": "Fr",
+      "sat": "Sa",
+      "sun": "So",
+      "mon_thu_time": "11:00–24:00",
+      "fri_time": "11:00–02:00",
+      "sat_time": "09:00–02:00",
+      "sun_time": "09:00–01:00"
+    }
+  },
+  "features": {
+    "balanced": "Perfekt ausbalancierte Mischungen",
+    "garnished": "Perfekt garniert",
+    "ice_cold": "Immer eiskalt",
+    "expertly": "Expertenhaft geschüttelt & gerührt"
+  },
+  "good_points": {
+    "ingredients": "Handverlesene Zutaten",
+    "techniques": "Signature-Techniken",
+    "artistry": "Barkunst in Aktion",
+    "flavors": "Frisch gemixte Aromen"
+  },
+  "art": {
+    "title": "Die KUNST",
+    "perfection": "Trinkwürdige Perfektion",
+    "craft": "Mit Handwerk gemacht, mit Leidenschaft eingeschenkt",
+    "description": "Das ist nicht nur ein Getränk. Es ist ein sorgfältig gestalteter Moment, der nur für Sie gemacht wurde."
+  }
+}

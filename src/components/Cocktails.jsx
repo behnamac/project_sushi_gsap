@@ -1,8 +1,13 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
-import { cocktailLists, mockTailLists } from "../../constants/index.js";
+import { useLanguage } from "../contexts/LanguageContext.jsx";
+import { getCocktailLists, getMocktailLists } from "../../constants/index.js";
 
 const Cocktails = () => {
+  const { t } = useLanguage();
+  const cocktailLists = getCocktailLists(t);
+  const mockTailLists = getMocktailLists(t);
+
   useGSAP(() => {
     const parallaxTimeline = gsap.timeline({
       scrollTrigger: {
@@ -35,7 +40,7 @@ const Cocktails = () => {
 
       <div className="list">
         <div className="popular">
-          <h2>Most popular cocktails:</h2>
+          <h2>{t("cocktails.popular")}</h2>
 
           <ul>
             {cocktailLists.map(({ name, country, detail, price }) => (
@@ -53,7 +58,7 @@ const Cocktails = () => {
         </div>
 
         <div className="loved">
-          <h2>Most loved mocktails:</h2>
+          <h2>{t("cocktails.mocktails")}</h2>
 
           <ul>
             {mockTailLists.map(({ name, country, detail, price }) => (

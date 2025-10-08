@@ -1,13 +1,16 @@
 "use client";
 
-import { allCocktails } from "../../constants/index.js";
 import { useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import { useLanguage } from "../contexts/LanguageContext.jsx";
+import { getAllCocktails } from "../../constants/index.js";
 
 const Menu = () => {
   const contentRef = useRef();
   const [currentIndex, setCurrentIndex] = useState(0);
+  const { t } = useLanguage();
+  const allCocktails = getAllCocktails(t);
 
   useGSAP(() => {
     gsap.fromTo("#title", { opacity: 0 }, { opacity: 1, duration: 1 });
@@ -73,7 +76,7 @@ const Menu = () => {
       />
 
       <h2 id="menu-heading" className="sr-only">
-        Cocktail Menu
+        {t("menu.title")}
       </h2>
 
       <nav className="cocktail-tabs" aria-label="Cocktail Navigation">
@@ -127,7 +130,7 @@ const Menu = () => {
 
         <div className="recipe">
           <div ref={contentRef} className="info">
-            <p>Recipe for:</p>
+            <p>{t("menu.specialty")}</p>
             <p id="title">{currentCocktail.name}</p>
           </div>
 
